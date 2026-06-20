@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">TrabalhoAV2</string>
+
+    <!-- ── Tela de Login ──────────────────────────────────────── -->
+    <string name="login_titulo">Bem-vindo</string>
+    <string name="login_subtitulo">Faça login para continuar</string>
+    <string name="login_hint_email">E-mail</string>
+    <string name="login_hint_senha">Senha</string>
+    <string name="login_checkbox_conectado">Permanecer conectado</string>
+    <string name="login_btn_entrar">Entrar</string>
+    <string name="login_btn_novo_usuario">Criar nova conta</string>
+    <string name="login_erro_campos">Preencha todos os campos</string>
+    <string name="login_erro_credenciais">E-mail ou senha inválidos</string>
+    <string name="login_sucesso">Login realizado com sucesso!</string>
+
+    <!-- ── Tela de Novo Usuário ────────────────────────────────── -->
+    <string name="novo_usuario_titulo">Nova Conta</string>
+    <string name="novo_usuario_subtitulo">Preencha os dados para se cadastrar</string>
+    <string name="novo_usuario_hint_nome">Nome completo</string>
+    <string name="novo_usuario_hint_email">E-mail</string>
+    <string name="novo_usuario_hint_senha">Senha</string>
+    <string name="novo_usuario_hint_confirmar_senha">Confirmar senha</string>
+    <string name="novo_usuario_btn_contatos">Buscar em Contatos</string>
+    <string name="novo_usuario_btn_cadastrar">Cadastrar</string>
+    <string name="novo_usuario_erro_campos">Preencha todos os campos</string>
+    <string name="novo_usuario_erro_senhas">As senhas não coincidem</string>
+    <string name="novo_usuario_erro_email_existe">Este e-mail já está cadastrado</string>
+    <string name="novo_usuario_sucesso">Usuário cadastrado com sucesso!</string>
+
+    <!-- ── Tela de Contatos ────────────────────────────────────── -->
+    <string name="contatos_titulo">Contatos do Aparelho</string>
+    <string name="contatos_hint_busca">Buscar contato…</string>
+    <string name="contatos_lista_vazia">Nenhum contato encontrado</string>
+    <string name="contatos_permissao_negada">Permissão para ler contatos foi negada</string>
+    <string name="contatos_permissao_titulo">Permissão Necessária</string>
+    <string name="contatos_permissao_mensagem">O app precisa acessar seus contatos para preencher o formulário automaticamente.</string>
+    <string name="contatos_sem_email">Sem e-mail</string>
+    <string name="contatos_sem_telefone">Sem telefone</string>
+
+    <!-- ── Tela Principal ──────────────────────────────────────── -->
+    <string name="principal_titulo">Clientes</string>
+    <string name="principal_lista_vazia">Nenhum cliente cadastrado.\nToque no + para adicionar.</string>
+    <string name="principal_btn_sair">Sair</string>
+    <string name="principal_cliente_deletado">Cliente removido com sucesso</string>
+    <string name="principal_confirmar_exclusao_titulo">Excluir Cliente</string>
+    <string name="principal_confirmar_exclusao_msg">Deseja realmente excluir o cliente \"%s\"?</string>
+    <string name="principal_btn_desfazer">Desfazer</string>
+
+    <!-- ── Tela de Formulário de Cliente ────────────────────────── -->
+    <string name="cliente_form_titulo_novo">Novo Cliente</string>
+    <string name="cliente_form_titulo_editar">Editar Cliente</string>
+    <string name="cliente_form_hint_nome">Nome completo</string>
+    <string name="cliente_form_hint_email">E-mail</string>
+    <string name="cliente_form_hint_telefone">Telefone</string>
+    <string name="cliente_form_hint_cpf">CPF</string>
+    <string name="cliente_form_hint_endereco">Endereço</string>
+    <string name="cliente_form_btn_contatos">Buscar em Contatos</string>
+    <string name="cliente_form_btn_salvar">Salvar</string>
+    <string name="cliente_form_erro_nome">O nome é obrigatório</string>
+    <string name="cliente_form_sucesso_inserir">Cliente cadastrado com sucesso!</string>
+    <string name="cliente_form_sucesso_atualizar">Cliente atualizado com sucesso!</string>
+
+    <!-- ── Geral ───────────────────────────────────────────────── -->
+    <string name="btn_voltar">Voltar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_confirmar">Confirmar</string>
+</resources>

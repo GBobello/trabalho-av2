@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissão para ler os contatos do aparelho (REQ07, REQ10) -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TrabalhoAV2">
+
+        <!-- Roteador: verifica SharedPreferences e redireciona -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Tela de Login (REQ04, REQ05) -->
+        <activity android:name=".activity.LoginActivity" />
+
+        <!-- Tela de Novo Usuário (REQ06) -->
+        <activity android:name=".activity.NovoUsuarioActivity" />
+
+        <!-- Tela de Contatos do Aparelho (REQ07, REQ10) — Reaproveitada -->
+        <activity android:name=".activity.ContatosActivity" />
+
+        <!-- Tela Principal — Listagem de Clientes (REQ08) -->
+        <activity android:name=".activity.PrincipalActivity" />
+
+        <!-- Formulário de Cliente — Criar/Editar (REQ09, REQ10) -->
+        <activity android:name=".activity.ClienteFormActivity" />
+
+    </application>
+
+</manifest>
